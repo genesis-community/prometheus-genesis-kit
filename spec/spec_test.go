@@ -70,6 +70,17 @@ var _ = Describe("Prometheus Kit", func() {
 			CPI:         "aws",
 		})
 		Test(Environment{
+			Name:        "bosh-env-mount",
+			CloudConfig: "aws",
+			CPI:         "aws",
+			Exodus:      "bosh-env-mount",
+		})
+		Test(Environment{
+			Name:        "alias-mgmt",
+			CloudConfig: "aws-resolute-mgmt",
+			CPI:         "aws",
+		})
+		Test(Environment{
 			Name:        "resolute-wrong-stemcell-os",
 			CloudConfig: "aws",
 			CPI:         "aws",

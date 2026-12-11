@@ -21,7 +21,7 @@ meta:
     alertmanager: (( vault meta.ocfp.vault.config "/fqdns:alertmanager" ))
 
   bosh:
-    base_env:            (( grab genesis.bosh_env || params.bosh || genesis.env || params.env ))
+    base_env:            (( grab $BOSH_ALIAS || genesis.bosh_env || params.bosh || genesis.env || params.env ))
     exodus_path:         (( concat $GENESIS_EXODUS_MOUNT meta.bosh.base_env "/bosh" ))
 
 

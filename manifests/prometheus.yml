@@ -1,6 +1,6 @@
 ---
 meta:
-  base_bosh_env:            (( grab genesis.bosh_env || params.bosh || genesis.env || params.env ))
+  base_bosh_env:            (( grab $BOSH_ALIAS || genesis.bosh_env || params.bosh || genesis.env || params.env ))
   default_bosh_exodus_path: (( concat meta.base_bosh_env "/bosh" ))
   bosh_exodus_path:         (( grab params.bosh_exodus_path || meta.default_bosh_exodus_path ))
   bosh_exodus_src:          (( concat  $GENESIS_EXODUS_MOUNT  meta.bosh_exodus_path ":" ))
