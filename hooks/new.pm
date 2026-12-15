@@ -1,4 +1,4 @@
-package Genesis::Hook::New::Prometheus v3.0.0;
+package Genesis::Hook::New::Prometheus v4.0.0;
 
 use v5.20;
 use warnings; # Genesis supports min perl v5.20.
